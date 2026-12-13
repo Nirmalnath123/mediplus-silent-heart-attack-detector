@@ -32,7 +32,7 @@ Note: the test set is small, and this is a research prototype, not a clinical to
 - Arduino pulse-sensor design for heart-rate monitoring
 
 ## My contribution
-[Edit this line to match exactly what you did]
+[Preprocessing and model training, Data collection and literature review, Hardware and sensors, Website or Android app]
 
 ## Files
 - Final project report (PDF)
